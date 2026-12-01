@@ -1,4 +1,4 @@
-# 🛰️ Threat Intel: Local Cyber Threat Intelligence Dashboard
+#  Threat Intel: Local Cyber Threat Intelligence Dashboard
 
 ## Overview
 Threat Intel is a lightweight **Windows dashboard** that pulls the latest **cyber security news, government advisories, actively exploited vulnerabilities and ransomware leak-site claims** into one page. Instead of checking a dozen sites every morning, it collects **27 public sources** every 30 minutes, groups stories that several outlets are covering, and ranks them by **coverage, severity and recency**.

@@ -1,0 +1,4 @@
+# Built on each PC by collect.ps1, not shared
+cache.json
+app/data.js
+collector.log

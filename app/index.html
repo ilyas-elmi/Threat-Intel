@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threat Intel</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="aura a1" aria-hidden="true"></div>
+<div class="aura a2" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+      <defs>
+        <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#3ee6c4"/><stop offset="1" stop-color="#5aa9ff"/>
+        </linearGradient>
+        <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#3ee6c4" stop-opacity="0"/><stop offset="1" stop-color="#3ee6c4" stop-opacity=".55"/>
+        </linearGradient>
+      </defs>
+      <circle cx="20" cy="20" r="17" fill="none" stroke="url(#lg)" stroke-width="2"/>
+      <circle cx="20" cy="20" r="11" fill="none" stroke="url(#lg)" stroke-width="1.4" opacity=".6"/>
+      <circle cx="20" cy="20" r="5" fill="none" stroke="url(#lg)" stroke-width="1.2" opacity=".4"/>
+      <g class="logo-sweep"><path d="M20 20 L20 3 A17 17 0 0 1 36 15 Z" fill="url(#sweep)"/></g>
+      <circle cx="28" cy="12" r="2.4" fill="#ff3b5c"/>
+    </svg>
+    <div>
+      <h1>Threat Intel</h1>
+      <div class="sub" id="status"><span class="pulse"></span><span id="statusText">Loading feeds...</span></div>
+    </div>
+  </div>
+  <label class="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input id="q" type="search" placeholder="Search stories, CVEs, threat actors, companies..." autocomplete="off" spellcheck="false">
+    <kbd>/</kbd>
+  </label>
+  <button id="reloadBtn" class="icon-btn" title="Reload the latest collected data">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
+  </button>
+</header>
+
+<section class="stats" id="stats"></section>
+
+<section class="hero-wrap">
+  <div class="section-head">
+    <h2><span class="dot hot"></span>Top stories</h2>
+    <span class="hint">Ranked by how many outlets are covering them, how severe and how recent</span>
+  </div>
+  <div class="hero" id="hero"></div>
+</section>
+
+<div class="layout">
+  <main>
+    <div class="section-head">
+      <h2><span class="dot"></span>All stories</h2>
+      <span class="hint" id="feedCount"></span>
+    </div>
+    <div class="toolbar">
+      <div class="chips" id="tagChips"></div>
+      <div class="controls">
+        <div class="seg" id="range">
+          <button data-v="1">24h</button><button data-v="3">3 days</button><button data-v="7">7 days</button><button data-v="14">14 days</button>
+        </div>
+        <select id="stype" title="Source type">
+          <option value="">All sources</option>
+          <option value="news">News outlets</option>
+          <option value="gov">Government</option>
+          <option value="research">Research teams</option>
+          <option value="mainstream">Mainstream press</option>
+          <option value="community">Community</option>
+        </select>
+        <select id="sort" title="Sort order">
+          <option value="new">Newest first</option>
+          <option value="cov">Most covered</option>
+        </select>
+        <label class="toggle"><input type="checkbox" id="unread"><span>Unread</span></label>
+        <label class="toggle"><input type="checkbox" id="saved"><span>Saved</span></label>
+        <button id="markAll" class="ghost">Mark all read</button>
+      </div>
+    </div>
+    <div id="feed" class="feed"></div>
+    <button id="more" class="more" hidden>Show more stories</button>
+  </main>
+
+  <aside>
+    <section class="panel" id="kevPanel"></section>
+    <section class="panel" id="ransomPanel"></section>
+    <section class="panel" id="trendPanel"></section>
+    <section class="panel" id="srcPanel"></section>
+  </aside>
+</div>
+
+<footer class="foot">
+  Threat Intel runs on this PC. It only downloads public news feeds and sends nothing about you anywhere.
+  Ransomware entries are <em>claims</em> posted by criminal groups and may be false or exaggerated.
+</footer>
+
+<div id="scrim" class="scrim" hidden></div>
+<aside id="reader" class="reader" aria-hidden="true" tabindex="-1"></aside>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

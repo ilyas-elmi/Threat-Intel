@@ -1,0 +1,34 @@
+[
+  { "name": "The Hacker News",      "type": "news",       "url": "https://feeds.feedburner.com/TheHackersNews" },
+  { "name": "BleepingComputer",     "type": "news",       "url": "https://www.bleepingcomputer.com/feed/" },
+  { "name": "Krebs on Security",    "type": "news",       "url": "https://krebsonsecurity.com/feed/" },
+  { "name": "The Record",           "type": "news",       "url": "https://therecord.media/feed" },
+  { "name": "SecurityWeek",         "type": "news",       "url": "https://www.securityweek.com/feed/" },
+  { "name": "Dark Reading",         "type": "news",       "url": "https://www.darkreading.com/rss.xml" },
+  { "name": "The Register",         "type": "news",       "url": "https://www.theregister.com/security/headlines.atom" },
+  { "name": "Ars Technica",         "type": "news",       "url": "https://arstechnica.com/security/feed/" },
+  { "name": "Help Net Security",    "type": "news",       "url": "https://www.helpnetsecurity.com/feed/" },
+  { "name": "Infosecurity Magazine","type": "news",       "url": "https://www.infosecurity-magazine.com/rss/news/" },
+  { "name": "DataBreaches.net",     "type": "news",       "url": "https://databreaches.net/feed/" },
+  { "name": "Graham Cluley",        "type": "news",       "url": "https://grahamcluley.com/feed/" },
+  { "name": "Schneier on Security", "type": "news",       "url": "https://www.schneier.com/feed/atom/" },
+
+  { "name": "CISA Advisories",      "type": "gov",        "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml" },
+  { "name": "UK NCSC",              "type": "gov",        "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml" },
+
+  { "name": "Microsoft Security",   "type": "research",   "url": "https://www.microsoft.com/en-us/security/blog/feed/" },
+  { "name": "Google Threat Intel",  "type": "research",   "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/" },
+  { "name": "Cisco Talos",          "type": "research",   "url": "https://blog.talosintelligence.com/rss/" },
+  { "name": "Unit 42",              "type": "research",   "url": "https://unit42.paloaltonetworks.com/feed/" },
+  { "name": "Check Point Research", "type": "research",   "url": "https://research.checkpoint.com/feed/" },
+  { "name": "ESET WeLiveSecurity",  "type": "research",   "url": "https://www.welivesecurity.com/en/rss/feed/" },
+  { "name": "SANS ISC",             "type": "research",   "url": "https://isc.sans.edu/rssfeed_full.xml" },
+
+  { "name": "Hacker News (YC)",     "type": "community",  "url": "https://hnrss.org/newest?points=75&q=security+OR+hack+OR+breach+OR+ransomware+OR+vulnerability" },
+
+  { "name": "BBC Technology",       "type": "mainstream", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "filter": "security" },
+  { "name": "Google News",          "type": "mainstream", "url": "https://news.google.com/rss/search?q=cyberattack+OR+%22data+breach%22+OR+ransomware+OR+hackers+when:2d&hl=en-GB&gl=GB&ceid=GB:en", "kind": "googlenews" },
+
+  { "name": "CISA KEV",             "type": "gov",        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json", "kind": "kev" },
+  { "name": "Ransomware.live",      "type": "ransomware", "url": "https://www.ransomware.live/rss.xml", "kind": "ransomware" }
+]
